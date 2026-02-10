@@ -1,0 +1,1 @@
+instal aplikasi VALID ID di play store atau klik website nya : https://bit.ly/validku
